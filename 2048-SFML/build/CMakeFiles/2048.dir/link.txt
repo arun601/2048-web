@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/2048.dir/src/main.cpp.o CMakeFiles/2048.dir/src/Board.cpp.o CMakeFiles/2048.dir/src/Game.cpp.o CMakeFiles/2048.dir/src/UI.cpp.o -o 2048  /opt/homebrew/opt/sfml@2/lib/libsfml-graphics.dylib /opt/homebrew/opt/sfml@2/lib/libsfml-window.dylib /opt/homebrew/opt/sfml@2/lib/libsfml-system.dylib

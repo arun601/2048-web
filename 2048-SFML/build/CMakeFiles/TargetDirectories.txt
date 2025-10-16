@@ -1,0 +1,3 @@
+/Users/arunyadav/Desktop/2048-sfml/build/CMakeFiles/2048.dir
+/Users/arunyadav/Desktop/2048-sfml/build/CMakeFiles/edit_cache.dir
+/Users/arunyadav/Desktop/2048-sfml/build/CMakeFiles/rebuild_cache.dir

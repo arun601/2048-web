@@ -1,0 +1,31 @@
+# 2048 - C++ (SFML)
+
+A desktop implementation of the 2048 game written in C++ using SFML.
+
+## Features
+
+- Configurable board size (default 4x4)
+- Slide/merge mechanics and scoring
+- GUI with keyboard controls (arrow keys)
+- Restart (R)
+- Clean modular code suitable for interviews
+
+## Requirements
+
+- C++17 compiler
+- CMake 3.10+
+- SFML 2.5+
+- Git (for version control)
+
+## Build (Linux / macOS)
+
+1. Install SFML (see https://www.sfml-dev.org/)
+2. Clone repo:
+   ```bash
+   git clone <repo-url>
+   cd 2048-cpp-sfml
+   mkdir build && cd build
+   cmake ..
+   make
+   ./2048
+   ```
