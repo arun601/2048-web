@@ -1,0 +1,66 @@
+@font-face {
+    font-family: "Roboto";
+    src: url("./assets/Roboto-Regular.ttf") format("truetype");
+  }
+  
+  body {
+    font-family: "Roboto", sans-serif;
+    background: #faf8ef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .container {
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 48px;
+    color: #776e65;
+    margin-bottom: 20px;
+  }
+  
+  #game-container {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(4, 100px);
+    gap: 10px;
+    background: #bbada0;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+    border-radius: 5px;
+    color: #776e65;
+    background: #cdc1b4;
+    transition: all 0.15s ease;
+  }
+  
+  .info {
+    margin-top: 20px;
+  }
+  
+  button {
+    padding: 8px 16px;
+    background-color: #8f7a66;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  button:hover {
+    background-color: #a68d7c;
+  }
+  
